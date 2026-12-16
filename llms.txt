@@ -1,0 +1,26 @@
+# FireRed-OpenStoryline
+
+> FireRed-OpenStoryline is an AI video editing agent that transforms manual editing into intention-driven directing through natural language interaction, LLM-powered planning, and precise tool orchestration. It facilitates transparent, human-in-the-loop creation with reusable Style Skills for consistent, professional storytelling
+
+## Documentation
+
+- [README](README.md): project overview and primary usage documentation.
+- [LICENSE](LICENSE): license terms.
+- [docs/](docs/): detailed technical documentation and references.
+
+## Technology
+
+- Python.
+
+## Project structure
+
+- `docs/`.
+- `prompts/`.
+- `scripts/`: developer and build scripts.
+- `src/`: primary source code.
+- `web/`: web application.
+
+## Repository
+
+- [GitHub repository](https://github.com/empresanjanini/FireRed-OpenStoryline)
+- Default branch: `main`.
