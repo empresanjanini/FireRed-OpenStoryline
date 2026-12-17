@@ -2,25 +2,24 @@
 
 > FireRed-OpenStoryline is an AI video editing agent that transforms manual editing into intention-driven directing through natural language interaction, LLM-powered planning, and precise tool orchestration. It facilitates transparent, human-in-the-loop creation with reusable Style Skills for consistent, professional storytelling
 
-## Documentation
+## Start here
 
-- [README](README.md): project overview and primary usage documentation.
-- [LICENSE](LICENSE): license terms.
-- [docs/](docs/): detailed technical documentation and references.
+- [README](./README.md): Project overview and primary usage documentation.
 
-## Technology
+## Project documentation
 
-- Python.
+- [Api Key](./docs/source/en/api-key.md): API reference.
+- [Api Key](./docs/source/zh/api-key.md): API reference.
+- [Faq](./docs/source/en/faq.md): Frequently asked questions.
+- [Guide](./docs/source/en/guide.md): Project documentation and usage guide.
+- [Faq](./docs/source/zh/faq.md): Frequently asked questions.
+- [Guide](./docs/source/zh/guide.md): Project documentation and usage guide.
 
-## Project structure
+## AI context
 
-- `docs/`.
-- `prompts/`.
-- `scripts/`: developer and build scripts.
-- `src/`: primary source code.
-- `web/`: web application.
+- [Openstoryline Install skill](./.claude/skills/openstoryline-install/SKILL.md): AI agent skill for Openstoryline Install.
+- [Openstoryline Use skill](./.claude/skills/openstoryline-use/SKILL.md): AI agent skill for Openstoryline Use.
 
-## Repository
+## Optional
 
-- [GitHub repository](https://github.com/empresanjanini/FireRed-OpenStoryline)
-- Default branch: `main`.
+- [Readme Zh](./README_zh.md): Additional-language README.
